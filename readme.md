@@ -1,5 +1,6 @@
 # Exercícios de Tuplas em Python
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
+![Status](https://img.shields.io/badge/status-conclu%C3%ADdo-brightgreen)
 
 ## Sobre mim
 
